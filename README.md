@@ -6,7 +6,7 @@
 ---
 ### Hi there 👋
 ---
-I am Daaris Ameen, NITT '23 Grad, currently SWE-1 @ Boeing.
+I am Daaris Ameen, B. TECH @ NITT '23, M. TECH @ IITM '27 - currently Sr. SWE @ Visa.
 I am a tech enthusiast who likes creating new things and experimenting with technical stuffs.
 I'm a fast learner and enjoy the challenges encountered along the way.
 
