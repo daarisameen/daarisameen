@@ -11,26 +11,48 @@ I am a tech enthusiast who likes creating new things and experimenting with tech
 I'm a fast learner and enjoy the challenges encountered along the way.
 
 
-### Languages and Tools: 
-<img align="left" alt="Python" width="50px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" />
-<img align="left" alt="C++" width="50px" src="https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg" />
-<img align="left" alt="HTML5" width="50px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-<img align="left" alt="CSS3" width="50px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-<img align="left" alt="Bootstrap" height="50px" width="50px" src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Bootstrap_logo.svg" />
-<img align="left" alt="Git" width="50px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />
-<img align="left" alt="GitHub" width="50px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png"/>
-<img align="left" alt="NoSQL" height="50px" width="100px" src="https://upload.wikimedia.org/wikipedia/commons/9/93/MongoDB_Logo.svg" />
-<img align="left" alt="MySQL" width="50px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />
-<img align="left" alt="Node" height="50px" width="50px" src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Node.js_logo.svg" />
-<img align="left" alt="React" width="50px" src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" />
-<img align="left" alt="Visual Studio Code" width="50px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
+### What I build
 
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+Tools that put AI and systems code to practical use, and that show how they reached an answer.
+
+| Project | What it does | Built with |
+|---|---|---|
+| **[Pocket Screen](https://github.com/daarisameen/Pocket-Screen)** | See and control a Mac from an iPhone's browser, end-to-end encrypted, on the same Wi-Fi or from any network | Swift, JavaScript, WebSockets |
+| **[Skill Video Assessment](https://github.com/daarisameen/Skill-Based-Video-Assessment---AI)** | Checks a video of a clinical skill against its checklist, item by item, with the moments that show each one | Python, FastAPI, Gemini, React, TypeScript |
+| **[Real or AI](https://github.com/daarisameen/real-or-ai-video-dectector)** | Estimates whether the person in a video is AI-generated, and shows the evidence | Python, FastAPI, Gemini, FFmpeg |
+| **[Apprentice AI Agent](https://github.com/daarisameen/Apprehenticeship-AI-Agent)** | Recommends decisions and learns new rules when the human reviewer disagrees | Python, standard library only |
+
+### Skills behind them
+
+- **Applied AI:** multimodal video and speech pipelines, where the model describes what it finds and plain code decides
+- **Human-in-the-loop agents:** explainable rules, checks against past decisions, change history and undo
+- **Backend:** HTTP APIs, background jobs, command-line tools and file processing
+- **Systems and networking:** live screen streaming, a web server and WebSockets written from scratch, adapting to slow connections
+- **Security:** end-to-end encryption, pairing by QR code, and keeping API keys out of code
+- **Frontend:** React and TypeScript apps, and touch controls for phones
+- **Testing and docs:** automated tests, installers, walkthroughs and architecture notes
+
+### Languages and Tools
+
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+
+**AI**<br>
+![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Vertex AI](https://img.shields.io/badge/Vertex%20AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
+
+**Backend**<br>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+
+**Web**<br>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**macOS**<br>
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white) ![ScreenCaptureKit](https://img.shields.io/badge/ScreenCaptureKit-000000?style=flat-square&logo=apple&logoColor=white) ![Network.framework](https://img.shields.io/badge/Network.framework-000000?style=flat-square&logo=apple&logoColor=white)
+
+**Tools**<br>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black) ![Cloudflare Tunnel](https://img.shields.io/badge/Cloudflare%20Tunnel-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+
+### More about me
 
 - 🏅 I was a Tech Member of CodeChef Student Chapter NIT Trichy (club closed).
 - 🎙️ My Interested topics are development (irrespective of Web/App/Games) & ML/DL.
