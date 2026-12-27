@@ -6,9 +6,10 @@
 ---
 ### Hi there 👋
 ---
-I am Daaris Ameen, B. TECH @ NITT '23, M. TECH @ IITM '27 - currently Sr. SWE @ Visa.
-I am a tech enthusiast who likes creating new things and experimenting with technical stuffs.
-I'm a fast learner and enjoy the challenges encountered along the way.
+- I am Daaris Ameen, **B. TECH @ NITT '23**, **M. TECH @ IITM '27**.
+- I have over 4 YOE and have worked with great organization like Boeing Aerospace and Visa Inc.
+- I am a tech enthusiast who likes creating new things and experimenting with technical stuffs.
+- I'm a fast learner and enjoy the challenges encountered along the way.
 
 
 ### What I build
@@ -54,7 +55,7 @@ Tools that put AI and systems code to practical use, and that show how they reac
 
 ### More about me
 
-- 🏅 I was a Tech Member of CodeChef Student Chapter NIT Trichy (club closed).
+- 🏅 I have published an IEEE paper on Machine Learning in Singapore: https://ieeexplore.ieee.org/document/10312330.
 - 🎙️ My Interested topics are development (irrespective of Web/App/Games) & ML/DL.
 - ⚡ Ask me about anything. If I didn't know maybe I will learn something new!
 - 📚 wrote a book regarding 'crack maang companies' and posted it on Amazon Kindle e-book store: [Amazon](https://www.amazon.com/DSA-questions-crack-dream-companies/dp/B0BF2Q742J/ref=sr_1_fkmr1_1?keywords=DSA+questions+to+crack+maang&qid=1668105028&sr=8-1-fkmr1)
